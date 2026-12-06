@@ -1,8 +1,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "My last $100 buys a bus ticket home, one hot meal for my mother, and keeps $20 for the ride back — broke is temporary, but showing up for the woman who raised me is not.";
+  "With my last $100 I'd buy my mom a ticket home, a sack of rice, and credit to call her and say sorry — broke is temporary, but the people who fed you first are not replaceable.";
 
 mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", line + "\n", "utf8");
+writeFileSync("/output/entry.txt", line);
 console.log(line);
